@@ -1,0 +1,5 @@
+/* style.css */
+body { --muted:#6b7280; }
+.nav-link{ color:#333; }
+.nav-link.active,.nav-link:hover{ background:#e9f5ef; color:#157347; }
+.table thead th{ font-size:14px; }
